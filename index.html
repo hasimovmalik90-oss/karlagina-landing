@@ -128,10 +128,10 @@ canvas#stars{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.48;}
 .stat-label{font-size:.72rem;color:var(--cream-mid);letter-spacing:.04em;line-height:1.4;}
 .ctbl{width:100%;border-collapse:collapse;font-size:.8rem;margin-bottom:28px;table-layout:fixed;}
 .ctbl th{padding:12px 10px;text-align:center;font-size:.66rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold-dim);border-bottom:1px solid var(--line);font-weight:400;}
-.ctbl td{padding:11px 10px;text-align:center;border-bottom:1px solid var(--line-soft);color:var(--cream-mid);word-wrap:break-word;}
+.ctbl td{padding:11px 10px;text-align:center;vertical-align:middle;border-bottom:1px solid var(--line-soft);color:var(--cream-mid);word-wrap:break-word;}
 .ctbl tr:hover td{background:rgba(255,255,255,.015);}
-.cy{color:var(--gold);text-shadow:0 0 6px rgba(201,169,110,.3);}
-.cn{color:rgba(255,255,255,.12);}
+.cy{color:var(--gold);text-shadow:0 0 6px rgba(201,169,110,.3);display:inline-flex;align-items:center;gap:4px;justify-content:center;}
+.cn{color:rgba(255,255,255,.12);display:inline-flex;align-items:center;gap:4px;justify-content:center;}
 .pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--line-soft);border:1px solid var(--line-soft);margin-bottom:28px;}
 .price-card{background:linear-gradient(160deg,#111116 0%,var(--bg) 100%);padding:32px 26px;display:flex;flex-direction:column;position:relative;overflow:hidden;transition:background .35s;}
 .price-card::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:0;transition:opacity .35s;}
