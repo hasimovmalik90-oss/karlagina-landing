@@ -126,7 +126,9 @@ canvas#stars{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.48;}
 .stat-num{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.5vw,2.8rem);font-weight:300;color:var(--gold-lt);text-shadow:0 0 14px rgba(201,169,110,.35),0 0 30px rgba(201,169,110,.15);line-height:1;margin-bottom:6px;}
 .stat-divider{width:20px;height:1px;background:var(--gold-dim);margin:0 auto 6px;opacity:.6;}
 .stat-label{font-size:.72rem;color:var(--cream-mid);letter-spacing:.04em;line-height:1.4;}
-.ctbl{width:100%;border-collapse:collapse;font-size:.8rem;margin-bottom:28px;table-layout:fixed;}
+.ctbl{width:100%;border-collapse:collapse;font-size:.8rem;margin-bottom:28px;}
+.ctbl col.col-crit{width:40%;}
+.ctbl col.col-val{width:30%;}
 .ctbl th{padding:12px 10px;text-align:center;font-size:.66rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold-dim);border-bottom:1px solid var(--line);font-weight:400;}
 .ctbl td{padding:11px 10px;text-align:center;border-bottom:1px solid var(--line-soft);color:var(--cream-mid);word-wrap:break-word;}
 .ctbl tr:hover td{background:rgba(255,255,255,.015);}
@@ -283,7 +285,7 @@ canvas#stars{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.48;}
 <section class="section"><div class="inner">
   <div class="section-label fade-in"><div class="label-line"></div><span class="label-text">Сравнение</span><div class="label-line"></div></div>
   <h2 class="section-heading fade-in">Почему стоит рассмотреть</h2>
-  <table class="ctbl fade-in fade-in-delay-1"><thead><tr><th>Критерий</th><th>Обычный выпускник</th><th>Мария Карлагина</th></tr></thead><tbody>
+  <table class="ctbl fade-in fade-in-delay-1"><colgroup><col class="col-crit"><col class="col-val"><col class="col-val"></colgroup><thead><tr><th>Критерий</th><th>Обычный выпускник</th><th>Мария Карлагина</th></tr></thead><tbody>
     <tr><td>Знание ГАС «Правосудие»</td><td><span class="cn">— Нет</span></td><td><span class="cy">◆ Работала</span></td></tr>
     <tr><td>Процессуальные документы</td><td><span class="cn">— Теория</span></td><td><span class="cy">◆ Реальный опыт</span></td></tr>
     <tr><td>Взаимодействие с госорганами</td><td><span class="cn">— Нет</span></td><td><span class="cy">◆ Ежедневно</span></td></tr>
