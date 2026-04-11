@@ -124,11 +124,9 @@ canvas#stars{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.48;}
 .stat-num{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.5vw,2.8rem);font-weight:300;color:var(--gold-lt);text-shadow:0 0 20px rgba(232,206,160,.55),0 0 50px rgba(201,169,110,.3),0 0 80px rgba(201,169,110,.15);line-height:1;margin-bottom:6px;}
 .stat-divider{width:20px;height:1px;background:var(--gold-dim);margin:0 auto 6px;opacity:.6;}
 .stat-label{font-size:.72rem;color:var(--cream-mid);letter-spacing:.04em;line-height:1.4;}
-.ctbl{width:100%;border-collapse:collapse;font-size:.8rem;margin-bottom:28px;}
-.ctbl th{padding:12px 14px;text-align:center;font-size:.66rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold-dim);border-bottom:1px solid var(--line);font-weight:400;}
-.ctbl th:first-child{text-align:left;}
-.ctbl td{padding:11px 14px;text-align:center;border-bottom:1px solid var(--line-soft);color:var(--cream-mid);}
-.ctbl td:first-child{text-align:left;color:var(--cream);}
+.ctbl{width:100%;border-collapse:collapse;font-size:.8rem;margin-bottom:28px;table-layout:fixed;}
+.ctbl th{padding:12px 10px;text-align:center;font-size:.66rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold-dim);border-bottom:1px solid var(--line);font-weight:400;}
+.ctbl td{padding:11px 10px;text-align:center;border-bottom:1px solid var(--line-soft);color:var(--cream-mid);word-wrap:break-word;}
 .ctbl tr:hover td{background:rgba(255,255,255,.015);}
 .cy{color:var(--gold);text-shadow:var(--glow-icon);}
 .cn{color:rgba(255,255,255,.12);}
